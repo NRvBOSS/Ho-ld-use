@@ -1,0 +1,136 @@
+{
+  "target_description": "bina.az elanındakı satış qiyməti (AZN). Real əməliyyat qiyməti deyil.",
+  "features": [
+    "area",
+    "room_number",
+    "floor_no",
+    "total_floors",
+    "category",
+    "location",
+    "title_deed",
+    "repair",
+    "mortgage"
+  ],
+  "model_files": {
+    "Linear Regression": "linear_regression.joblib",
+    "Random Forest": "random_forest.joblib"
+  },
+  "best_model": "Random Forest",
+  "train_size": 27718,
+  "test_size": 6930,
+  "options": {
+    "category": [
+      "Köhnə tikili",
+      "Yeni tikili"
+    ],
+    "location": [
+      "20 Yanvar m.",
+      "28 May m.",
+      "7-ci mikrorayon q.",
+      "8-ci kilometr q.",
+      "8-ci mikrorayon q.",
+      "8 Noyabr m.",
+      "9-cu mikrorayon q.",
+      "Abşeron r.",
+      "Avtovağzal m.",
+      "Azadlıq Prospekti m.",
+      "Ağ şəhər q.",
+      "Badamdar q.",
+      "Bakıxanov q.",
+      "Bayıl q.",
+      "Biləcəri q.",
+      "Binəqədi q.",
+      "Binəqədi r.",
+      "Dərnəgül m.",
+      "Elmlər Akademiyası m.",
+      "Gənclik m.",
+      "Hövsan q.",
+      "Həzi Aslanov m.",
+      "Həzi Aslanov q.",
+      "Koroğlu m.",
+      "Köhnə Günəşli q.",
+      "Lökbatan q.",
+      "Masazır q.",
+      "Massiv D q.",
+      "Memar Əcəmi m.",
+      "Məmmədli q.",
+      "Nardaran q.",
+      "Neftçilər m.",
+      "Nizami m.",
+      "Nizami r.",
+      "Nərimanov r.",
+      "Nəriman Nərimanov m.",
+      "Nəsimi m.",
+      "Nəsimi r.",
+      "Qara Qarayev m.",
+      "Qaraçuxur q.",
+      "Sabunçu r.",
+      "Sahil m.",
+      "Suraxanı r.",
+      "Səbail r.",
+      "Xalqlar Dostluğu m.",
+      "Xətai r.",
+      "Yasamal q.",
+      "Yasamal r.",
+      "Yeni Günəşli q.",
+      "Yeni Yasamal q.",
+      "Zığ q.",
+      "İnşaatçılar m.",
+      "İçəri Şəhər m.",
+      "Şah İsmayıl Xətai m.",
+      "Əhmədli m.",
+      "Əhmədli q.",
+      "Əmircan q."
+    ],
+    "title_deed": [
+      "var",
+      "yoxdur"
+    ],
+    "repair": [
+      "var",
+      "yoxdur"
+    ],
+    "mortgage": [
+      "var",
+      "yoxdur"
+    ]
+  },
+  "ranges": {
+    "area": [
+      16.5,
+      500.0
+    ],
+    "room_number": [
+      1.0,
+      10.0
+    ],
+    "floor_no": [
+      1.0,
+      27.0
+    ],
+    "total_floors": [
+      1.0,
+      37.0
+    ]
+  },
+  "metrics": [
+    {
+      "model": "Linear Regression",
+      "MAE": 43720.7246,
+      "RMSE": 77163.6605,
+      "R2": 0.7521,
+      "train_MAE": 43532.9013,
+      "train_RMSE": 79690.0878,
+      "train_R2": 0.7492
+    },
+    {
+      "model": "Random Forest",
+      "MAE": 27453.9762,
+      "RMSE": 62418.5102,
+      "R2": 0.8378,
+      "train_MAE": 15387.5834,
+      "train_RMSE": 35211.9017,
+      "train_R2": 0.951
+    }
+  ]
+}
